@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Манчкин</string>
+    <string name="subtitle">Мобильный пульт игрока</string>
+    <string name="btn_scan_qr">📷  Сканировать QR комнаты</string>
+    <string name="btn_connect">⚔  Подключиться к столу</string>
+    <string name="btn_quick_connect">⚡  Последний сервер</string>
+    <string name="label_server">Адрес сервера (Wi-Fi или Онлайн)</string>
+    <string name="hint_server">192.168.0.110:8000 или https://…</string>
+    <string name="label_room">Код комнаты (необязательно)</string>
+    <string name="hint_room">Например: ABCD</string>
+    <string name="label_recent">Недавние серверы</string>
+    <string name="hint_wifi">Телефон и ПК должны быть в одной Wi-Fi сети. Отсканируйте QR-код на экране ПК или ТВ.</string>
+    <string name="scan_prompt">Наведите камеру на QR-код комнаты Манчкин</string>
+    <string name="checking_server">Проверяю связь с сервером…</string>
+    <string name="err_invalid_url">Введите корректный IP или ссылку (например, 192.168.0.110:8000)</string>
+    <string name="err_invalid_qr">QR-код не содержит ссылку на сервер Манчкин</string>
+    <string name="err_unreachable">Сервер не отвечает. Проверьте Wi-Fi и что на ПК запущен start_game.bat</string>
+    <string name="btn_retry">🔄  Повторить</string>
+    <string name="btn_change_server">🌐  Сменить сервер</string>
+</resources>

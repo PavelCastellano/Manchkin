@@ -83,7 +83,7 @@ class GameActivity : AppCompatActivity() {
     }
 
     private fun applySystemBarInsets() {
-        WindowCompat.setDecorFitsSystemWindows(window, false)
+        WindowCompat.setDecorFitsSystemWindows(window, true)
         val controller = WindowInsetsControllerCompat(window, window.decorView)
         controller.isAppearanceLightStatusBars = false
         controller.isAppearanceLightNavigationBars = false
@@ -95,7 +95,7 @@ class GameActivity : AppCompatActivity() {
                     or WindowInsetsCompat.Type.ime(),
             )
             v.setPadding(bars.left, bars.top, bars.right, bars.bottom)
-            insets
+            WindowInsetsCompat.CONSUMED
         }
         ViewCompat.requestApplyInsets(root)
     }

@@ -13,8 +13,8 @@ android {
         applicationId = "ru.munchkin.mobile"
         minSdk = 24
         targetSdk = 35
-        versionCode = (System.getenv("APK_VERSION_CODE")?.toIntOrNull()) ?: 2
-        versionName = System.getenv("APK_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0.1"
+        versionCode = (System.getenv("APK_VERSION_CODE")?.toIntOrNull()) ?: 3
+        versionName = System.getenv("APK_VERSION_NAME")?.takeIf { it.isNotBlank() } ?: "1.0.2"
     }
 
     val releaseKeystorePath = System.getenv("RELEASE_KEYSTORE_PATH")

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MunchkinMobile" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorPrimaryDark">@color/bg_felt</item>
+        <item name="colorAccent">@color/gold_bright</item>
+        <item name="android:windowBackground">@color/bg_felt</item>
+        <item name="android:statusBarColor">@color/bg_felt</item>
+        <item name="android:navigationBarColor">@color/bg_felt</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <!-- Disable forced Android 15 edge-to-edge so status bar (clock/battery) never overlaps WebView header -->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

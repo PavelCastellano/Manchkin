@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Манчкин ТВ</string>
+    <string name="tv_subtitle">Большой экран для игры компанией</string>
+    <string name="tv_active_rooms">Активные комнаты на сервере</string>
+    <string name="tv_no_rooms">Пока нет открытых комнат.\nСоздайте партию на ПК или телефоне — она появится здесь автоматически.</string>
+    <string name="tv_server_label">Адрес игрового сервера (ПК в Wi-Fi)</string>
+    <string name="tv_btn_refresh">🔄 Обновить</string>
+    <string name="tv_btn_scan_lan">🔍 Найти ПК в Wi-Fi</string>
+    <string name="tv_btn_open_manual">📺 Открыть по коду</string>
+    <string name="tv_hint_remote">Пульт ТВ: стрелки для выбора · OK открыть · Назад / Меню — QR, музыка и смена комнаты</string>
+</resources>

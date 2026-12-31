@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "MunchkinMobile"
-include(":app")
+include(":app", ":tv")

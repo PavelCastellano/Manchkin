@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MunchkinTv" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorPrimaryDark">@color/bg_felt</item>
+        <item name="colorAccent">@color/gold_bright</item>
+        <item name="android:windowBackground">@color/bg_felt</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+</resources>
